@@ -2,9 +2,9 @@
 
 > ⚠️ **Vérifiez l'adresse en haut de votre navigateur.** Si elle contient `MediaDesignLab-EDNA`, vous êtes dans le dépôt du lab (le modèle) : **ne modifiez rien ici**. Votre travail se fait dans `votre-pseudo/examen-vibe-coding`.
 
-[Timothée Delbecque]
+Timothée Delbecque
 
-**Mon site en ligne** : [https://timotheedelbecque.github.io/examen-vibe-coding/]
+**Mon site en ligne** : https://timotheedelbecque.github.io/examen-vibe-coding/
 
 ---
 
