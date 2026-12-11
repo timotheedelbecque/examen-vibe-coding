@@ -8,12 +8,12 @@
 
 ## Couleurs
 - Texte : À compléter (code hexadécimal, par exemple #1A1A1A)
-- Fond : À compléter
+- Fond : Bleu marine
 - Accent (liens, boutons) : À compléter
 
 ## Typographie
-- Police : À compléter
-- Taille minimale du texte : À compléter
+- Police : Poppin
+- Taille minimale du texte : 16px
 
 ## Ton
 - Tutoiement ou vouvoiement, style des phrases : À compléter
