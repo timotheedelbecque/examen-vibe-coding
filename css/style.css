@@ -1,0 +1,72 @@
+body {
+  background: #d9d9d9;
+  font-family: "Times New Roman", serif;
+  font-size: 13px;
+  color: #777777;
+}
+
+.page {
+  background: #eeeeee;
+  border: 3px double #999999;
+}
+
+.bandeau {
+  background: #ff6600;
+  padding: 20px;
+  text-align: center;
+}
+
+.gros-titre {
+  font-family: "Comic Sans MS", cursive;
+  font-size: 30px;
+  color: #ffcc00;
+}
+
+.sous-titre {
+  font-size: 11px;
+  color: #ffe0c0;
+  font-style: italic;
+}
+
+.colonne-gauche {
+  vertical-align: top;
+  background: #cccccc;
+  padding: 10px;
+}
+
+.menu-titre {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.colonne-droite {
+  vertical-align: top;
+  padding: 10px 20px;
+  text-align: justify;
+}
+
+.titre {
+  font-size: 16px;
+  font-weight: bold;
+  color: #ff6600;
+  margin-top: 15px;
+}
+
+.petit {
+  font-size: 10px;
+}
+
+a {
+  color: #999999;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: none;
+}
+
+.pied {
+  font-size: 10px;
+  text-align: center;
+  padding: 5px;
+}

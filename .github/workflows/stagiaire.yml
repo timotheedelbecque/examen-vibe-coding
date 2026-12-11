@@ -1,0 +1,32 @@
+# Ne pas modifier : ce robot dépose la proposition du stagiaire de La Rustine
+# dans une branche, après votre premier commit sur main.
+name: Proposition du stagiaire
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  proposer:
+    # Jamais dans le modèle du lab : seulement dans les dépôts des étudiants.
+    if: github.repository != 'MediaDesignLab-EDNA/examen-vibe-coding'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Déposer la page Infos pratiques dans une branche
+        run: |
+          if git ls-remote --exit-code --heads origin stagiaire-infos-pratiques > /dev/null; then
+            echo "La branche du stagiaire existe déjà."; exit 0
+          fi
+          if [ -f infos-pratiques.html ]; then
+            echo "La page Infos pratiques est déjà dans main."; exit 0
+          fi
+          git config user.name "Léo (stagiaire)"
+          git config user.email "stagiaire@larustine.example"
+          git switch -c stagiaire-infos-pratiques
+          cp .github/stagiaire/infos-pratiques.html infos-pratiques.html
+          git add infos-pratiques.html
+          git commit -m "Ajoute la page Infos pratiques"
+          git push origin stagiaire-infos-pratiques
+          echo "Proposition déposée dans la branche stagiaire-infos-pratiques."

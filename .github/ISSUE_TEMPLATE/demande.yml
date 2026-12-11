@@ -1,0 +1,29 @@
+name: Demande d'évolution
+description: Décrire une évolution du site, pour qu'on puisse la réaliser puis la vérifier
+title: "Accueil : "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Le problème aujourd'hui
+      description: Ce qui gêne Inès sur la page actuelle, en deux ou trois phrases.
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce qui devrait se passer
+      description: Au moins trois critères « quand… → je vois… », vérifiables par oui ou par non, sans vous poser de question.
+      placeholder: |
+        - quand j'ouvre la page sur mon téléphone → je vois …
+        - quand … → je vois …
+        - quand … → je vois …
+    validations:
+      required: true
+  - type: checkboxes
+    id: charte
+    attributes:
+      label: Avant de commencer
+      options:
+        - label: DESIGN.md est complété et enregistré dans main.
